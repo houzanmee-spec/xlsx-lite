@@ -1,0 +1,48 @@
+{
+    "name": "houzanmee/xlsx-lite",
+    "description": "Write valid Excel .xlsx files with zero Composer dependencies: just PHP 8.2+ and ext-zip.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["xlsx", "excel", "spreadsheet", "export", "openxml", "office", "writer", "laravel"],
+    "homepage": "https://github.com/houzanmee-spec/xlsx-lite",
+    "authors": [
+        {
+            "name": "Eliot Houzanme",
+            "homepage": "https://github.com/houzanmee-spec"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/houzanmee-spec/xlsx-lite/issues",
+        "source": "https://github.com/houzanmee-spec/xlsx-lite"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-zip": "*"
+    },
+    "require-dev": {
+        "ext-dom": "*",
+        "phpunit/phpunit": "^11.5",
+        "squizlabs/php_codesniffer": "^3.10"
+    },
+    "suggest": {
+        "illuminate/http": "To use the optional Laravel download response (Houzanmee\\XlsxLite\\Laravel\\XlsxResponse)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Houzanmee\\XlsxLite\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Houzanmee\\XlsxLite\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs": "phpcs",
+        "cs-fix": "phpcbf"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

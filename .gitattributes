@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.xlsx binary
+
+# Not shipped in the Composer package (composer install --prefer-dist).
+/.github            export-ignore
+/tests              export-ignore
+/.gitattributes     export-ignore
+/.gitignore         export-ignore
+/phpunit.xml.dist   export-ignore
+/phpcs.xml.dist     export-ignore
+/CONTRIBUTING.md    export-ignore
